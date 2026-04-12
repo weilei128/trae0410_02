@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_BASE_URL = '/api/users'
+const API_BASE_URL = '/10011/api/users'
 
 export default {
   getAllUsers() {
